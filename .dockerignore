@@ -1,0 +1,20 @@
+# Docker build context — в образ не попадает
+node_modules
+.next
+.git
+db
+upload
+download
+skills
+.zscripts
+.claude
+.z-ai-config
+docs
+tests
+examples
+mini-services
+*.log
+dev.log
+server.log
+.env
+.env.example
